@@ -1,0 +1,26 @@
+# Node modules
+frontend/node_modules/
+frontend/dist/
+
+# Python virtual environment
+backend/venv/
+
+# Python caches
+**/__pycache__/
+**/*.pyc
+
+# Environment files
+.env
+.env.local
+
+# Uploads (should be ignored)
+backend/uploads/
+
+# Docker files
+docker/*.log
+
+# VS Code settings
+.vscode/
+
+# MacOS files
+.DS_Store
